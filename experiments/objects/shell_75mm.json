@@ -1,0 +1,9 @@
+{
+  "name": "German 7.5 cm mountain gun smoke shell",
+  "length": 0.24,
+  "diameter": [0.075, 0.055],
+  "thickness": [0.005, 0.004],
+  "magnetization": 19500.0,
+  "gradiometer_offset": 0.5,
+  "rotation_columns": ["RotationX", "RotationZ", "RotationY"]
+}

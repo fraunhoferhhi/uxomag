@@ -1,0 +1,9 @@
+{
+  "name": "Russian BR-365K 8.5 cm anti-tank projectile",
+  "length": 0.26,
+  "diameter": [0.070, 0.085],
+  "thickness": [0.035, 0.025],
+  "magnetization": 8000.0,
+  "gradiometer_offset": 0.5,
+  "rotation_columns": ["RotationX", "RotationZ", "RotationY"]
+}

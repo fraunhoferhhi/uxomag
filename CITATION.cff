@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "uxomag: differentiable simulation of magnetic UXO surveys"
+type: software
+authors:
+  - family-names: Kovalenko
+    given-names: Nikita
+    affiliation: Fraunhofer Heinrich Hertz Institute HHI
+  - family-names: Przewozny
+    given-names: David
+    affiliation: Fraunhofer Heinrich Hertz Institute HHI
+  - family-names: Chojecki
+    given-names: Paul
+    affiliation: Fraunhofer Heinrich Hertz Institute HHI
+  - family-names: Eisert
+    given-names: Peter
+    affiliation: Fraunhofer Heinrich Hertz Institute HHI
+  - family-names: Hilsmann
+    given-names: Anna
+    affiliation: Fraunhofer Heinrich Hertz Institute HHI
+  - family-names: Bosse
+    given-names: Sebastian
+    affiliation: Fraunhofer Heinrich Hertz Institute HHI
+repository-code: "https://github.com/fraunhoferhhi/uxomag"
+license-url: "https://github.com/fraunhoferhhi/uxomag/blob/main/LICENSE"
+version: 0.1.0
+preferred-citation:
+  type: article
+  title: "Differentiable Simulation of Magnetic UXO Surveys from Source Models to Field Data"
+  authors:
+    - family-names: Kovalenko
+      given-names: Nikita
+      affiliation: Fraunhofer Heinrich Hertz Institute HHI
+    - family-names: Przewozny
+      given-names: David
+      affiliation: Fraunhofer Heinrich Hertz Institute HHI
+    - family-names: Chojecki
+      given-names: Paul
+      affiliation: Fraunhofer Heinrich Hertz Institute HHI
+    - family-names: Eisert
+      given-names: Peter
+      affiliation: Fraunhofer Heinrich Hertz Institute HHI
+    - family-names: Hilsmann
+      given-names: Anna
+      affiliation: Fraunhofer Heinrich Hertz Institute HHI
+    - family-names: Bosse
+      given-names: Sebastian
+      affiliation: Fraunhofer Heinrich Hertz Institute HHI
+  journal: "IEEE Sensors Journal"
+  status: submitted
